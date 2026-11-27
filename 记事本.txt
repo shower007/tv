@@ -1,6 +1,7 @@
 https://github.com/ZhuLinsen/daily_stock_analysis
 https://github.com/qusong0627/QuantMind
 https://github.com/hzy1522/tickflow-stock-panel
+https://github.com/anefzaoui/misterdownloadmanager
 
 
 Activate Windows / Office   https://github.com/massgravel/Microsoft-Activation-Scripts
@@ -9,7 +10,6 @@ Twitter Video Downloader     https://chromevideodownloader.com/welcome?lang=zh_C
 形如菜单                      https://github.com/Open-Shell/Open-Shell-Menu
 随身听书                      https://github.com/whykang/ssts
 外区ID                       https://consumer.huawei.com/hk/mobileservices/id/
-
 
 ‌关闭休眠模式：以管理员身份运行‌：右键开始菜单，选择“命令提示符（管理员）”或“Windows 终端（管理员）”。
 ‌执行命令‌：输入 powercfg -h off 回车，无提示即成功，hiberfil.sys 自动消失。‌想恢复‌：输入 powercfg -h on，休眠和文件会回来。‌‌
