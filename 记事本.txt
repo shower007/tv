@@ -3,6 +3,9 @@ https://github.com/qusong0627/QuantMind
 https://github.com/hzy1522/tickflow-stock-panel
 https://github.com/anefzaoui/misterdownloadmanager
 https://github.com/kunkundi/crossdesk
+https://github.com/storytold/craft-anything
+
+
 
 Activate Windows / Office   https://github.com/massgravel/Microsoft-Activation-Scripts
 IDM-Activation-Script        https://github.com/hanmaoye/IDM-Activation-Script  
