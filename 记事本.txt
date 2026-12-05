@@ -4,7 +4,7 @@ https://github.com/hzy1522/tickflow-stock-panel
 https://github.com/anefzaoui/misterdownloadmanager
 https://github.com/kunkundi/crossdesk
 https://github.com/storytold/craft-anything
-
+https://github.com/khscience/OSkhQuant
 
 
 Activate Windows / Office   https://github.com/massgravel/Microsoft-Activation-Scripts
