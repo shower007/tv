@@ -56,6 +56,7 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 云南卫视,http://192.168.2.1:3802/live/yunnanws
 山西卫视,http://192.168.2.1:3802/live/shanxiws
 青海卫视,http://192.168.2.1:3802/live/qinghaiws
+西藏卫视,http://192.168.2.1:3802/live/xizangws
 中国教育电视台一套,http://192.168.2.1:3802/live/cetv1
 
 
