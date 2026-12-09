@@ -27,14 +27,6 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 江苏卫视4K,http://192.168.2.1:3000/js_jsws4k/playlist.m3u8
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 
-天津新闻,http://192.168.2.1:3000/tj_tianjin-news
-天津文艺,http://192.168.2.1:3000/tj_tianjin-arts
-天津影视,http://192.168.2.1:3000/tj_tianjin-film
-天津都市,http://192.168.2.1:3000/tj_tianjin-city
-天津体育,http://192.168.2.1:3000/tj_tianjin-sports
-天津教育,http://192.168.2.1:3000/tj_tianjin-education
-
-
 北京卫视,http://192.168.2.1:3802/live/beijingws
 江苏卫视,http://192.168.2.1:3802/live/jiangsuws
 东方卫视,http://192.168.2.1:3802/live/dongfangws
@@ -66,6 +58,13 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 青海卫视,http://192.168.2.1:3802/live/qinghaiws
 西藏卫视,http://192.168.2.1:3802/live/xizangws
 中国教育电视台一套,http://192.168.2.1:3802/live/cetv1
+
+天津新闻,http://192.168.2.1:3000/tj_tianjin-news
+天津文艺,http://192.168.2.1:3000/tj_tianjin-arts
+天津影视,http://192.168.2.1:3000/tj_tianjin-film
+天津都市,http://192.168.2.1:3000/tj_tianjin-city
+天津体育,http://192.168.2.1:3000/tj_tianjin-sports
+天津教育,http://192.168.2.1:3000/tj_tianjin-education
 
 
 江苏卫视,http://192.168.2.1:3000/js_jsws/playlist.m3u8
@@ -142,14 +141,6 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 东方卫视,http://192.168.2.1:3000/sh_dongfang/playlist.m3u8
 新闻综合,http://192.168.2.1:3000/sh_xinwen/playlist.m3u8
 都市频道,http://192.168.2.1:3000/sh_dushi/playlist.m3u8
-
-
-
-
-
-
-
-
 湖北卫视,http://192.168.2.1:3000/hubei_ws/playlist.m3u8
 湖北经视,http://192.168.2.1:3000/hubei_js/playlist.m3u8
 湖北综合,http://192.168.2.1:3000/hubei_zh/playlist.m3u8
@@ -158,16 +149,3 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 湖北垄上,http://192.168.2.1:3000/hubei_ls/playlist.m3u8
 云南卫视,http://192.168.2.1:3000/yn_weishi/playlist.m3u8
 云南都市,http://192.168.2.1:3000/yn_dushi/playlist.m3u8
-
-
-
-
-
-
-
-
-
-
-
-
-
