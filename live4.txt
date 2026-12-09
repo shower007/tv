@@ -61,7 +61,7 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 新疆卫视,http://192.168.2.1:3802/live/xinjiangws
 
 江苏卫视,http://192.168.2.1:3000/js_jsws/playlist.m3u8
-江苏卫视4),http://192.168.2.1:3000/js_jsws4k/playlist.m3u8
+江苏卫视4K,http://192.168.2.1:3000/js_jsws4k/playlist.m3u8
 江苏城市,http://192.168.2.1:3000/js_jscs/playlist.m3u8
 江苏综艺,http://192.168.2.1:3000/js_jszy/playlist.m3u8
 江苏影视,http://192.168.2.1:3000/js_jsys/playlist.m3u8
