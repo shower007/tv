@@ -27,6 +27,14 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 江苏卫视4K,http://192.168.2.1:3000/js_jsws4k/playlist.m3u8
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 
+天津新闻,http://192.168.2.1:3000/tj_tianjin-news
+天津文艺,http://192.168.2.1:3000/tj_tianjin-arts
+天津影视,http://192.168.2.1:3000/tj_tianjin-film
+天津都市,http://192.168.2.1:3000/tj_tianjin-city
+天津体育,http://192.168.2.1:3000/tj_tianjin-sports
+天津教育,http://192.168.2.1:3000/tj_tianjin-education
+
+
 北京卫视,http://192.168.2.1:3802/live/beijingws
 江苏卫视,http://192.168.2.1:3802/live/jiangsuws
 东方卫视,http://192.168.2.1:3802/live/dongfangws
@@ -68,20 +76,15 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 江苏新闻,http://192.168.2.1:3000/js_jsxw/playlist.m3u8
 江苏教育,http://192.168.2.1:3000/js_jsjy/playlist.m3u8
 江苏体育休闲,http://192.168.2.1:3000/js_jsxx/playlist.m3u8
-
-江苏国际,http://192.168.2.1:3000/js_jsgj/playlist.m3u8
+山东卫视,http://192.168.2.1:3000/sd_sdtv/playlist.m3u8
 广西卫视,http://192.168.2.1:3000/gx_%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86/playlist.m3u8
 综艺旅游频道,http://192.168.2.1:3000/gx_%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8%E9%A2%91%E9%81%93/playlist.m3u8
 都市频道,http://192.168.2.1:3000/gx_%E9%83%BD%E5%B8%82%E9%A2%91%E9%81%93/playlist.m3u8
 影视频道,http://192.168.2.1:3000/gx_%E5%BD%B1%E8%A7%86%E9%A2%91%E9%81%93/playlist.m3u8
 新闻频道,http://192.168.2.1:3000/gx_%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93/playlist.m3u8
-国际频道,http://192.168.2.1:3000/gx_%E5%9B%BD%E9%99%85%E9%A2%91%E9%81%93/playlist.m3u8
-
-
 中国教育电视台CETV-1频道,http://192.168.2.1:3000/gx_%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E7%94%B5%E8%A7%86%E5%8F%B0CETV-1%E9%A2%91%E9%81%93/playlist.m3u8
 中国教育电视台CETV-2频道,http://192.168.2.1:3000/gx_%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E7%94%B5%E8%A7%86%E5%8F%B0CETV-2%E9%A2%91%E9%81%93/playlist.m3u8
 中国教育电视台CETV-4频道,http://192.168.2.1:3000/gx_%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E7%94%B5%E8%A7%86%E5%8F%B0CETV-4%E9%A2%91%E9%81%93/playlist.m3u8
-
 吉林卫视,http://192.168.2.1:3000/jlntv_satellite/playlist.m3u8
 吉林都市,http://192.168.2.1:3000/jlntv_city/playlist.m3u8
 吉林生活,http://192.168.2.1:3000/jlntv_life/playlist.m3u8
@@ -107,19 +110,13 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 海南卫视,http://192.168.2.1:3000/hainan_lywsgq/playlist.m3u8
 三沙卫视,http://192.168.2.1:3000/hainan_ssws/playlist.m3u8
 海南自贸,http://192.168.2.1:3000/hainan_jjpd/playlist.m3u8
-
 河南卫视,http://192.168.2.1:3000/hn_henanweishi/playlist.m3u8
 新闻频道,http://192.168.2.1:3000/hn_xinwen/playlist.m3u8
 都市频道,http://192.168.2.1:3000/hn_dushi/playlist.m3u8
-
 公共频道,http://192.168.2.1:3000/hn_gonggong/playlist.m3u8
 河南乡村频道,http://192.168.2.1:3000/hn_xiangcun/playlist.m3u8
 电视剧频道,http://192.168.2.1:3000/hn_dianshiju/playlist.m3u8
-梨园频道,http://192.168.2.1:3000/hn_liyuan/playlist.m3u8
-文物宝库,http://192.168.2.1:3000/hn_wenwu/playlist.m3u8
-
 睛彩中原,http://192.168.2.1:3000/hn_jingcai/playlist.m3u8
-
 山西卫视,http://192.168.2.1:3000/sxr_shanxiweishi/playlist.m3u8
 黄河电视台,http://192.168.2.1:3000/sxr_huanghetv/playlist.m3u8
 山西影视,http://192.168.2.1:3000/sxr_shanxiyingshi/playlist.m3u8
@@ -140,28 +137,15 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 甘肃卫视,http://192.168.2.1:3000/gs_gansuws/playlist.m3u8
 文化影视,http://192.168.2.1:3000/gs_wenhuayingshi/playlist.m3u8
 移动电视,http://192.168.2.1:3000/gs_yidongdianshi/playlist.m3u8
-
 科教频道,http://192.168.2.1:3000/gs_kejiaopindao/playlist.m3u8
 公共应急,http://192.168.2.1:3000/gs_gonggongyingji/playlist.m3u8
 东方卫视,http://192.168.2.1:3000/sh_dongfang/playlist.m3u8
 新闻综合,http://192.168.2.1:3000/sh_xinwen/playlist.m3u8
-
-第一财经,http://192.168.2.1:3000/sh_diyicaijing/playlist.m3u8
-
-
-
-
 都市频道,http://192.168.2.1:3000/sh_dushi/playlist.m3u8
-山东卫视,http://192.168.2.1:3000/sd_sdtv/playlist.m3u8
 
 
-广东卫视,http://192.168.2.1:3000/gd_gdws/playlist.m3u8
-广州综合,http://192.168.2.1:3000/huacheng_3001/playlist.m3u8
 
-广州新闻,http://192.168.2.1:3000/huacheng_3002/playlist.m3u8
-广东新闻,http://192.168.2.1:3000/gd_gdxw/playlist.m3u8
-广州南国都市4K,http://192.168.2.1:3000/huacheng_3003/playlist.m3u8
-广东民生,http://192.168.2.1:3000/gd_gdms/playlist.m3u8
+
 
 
 
@@ -178,12 +162,7 @@ CCTV怀旧剧场,http://192.168.2.1:3802/live/cctvhuaijiujuchang
 
 
 
-天津新闻,http://192.168.2.1:3000/tj_tianjin-news
-天津文艺,http://192.168.2.1:3000/tj_tianjin-arts
-天津影视,http://192.168.2.1:3000/tj_tianjin-film
-天津都市,http://192.168.2.1:3000/tj_tianjin-city
-天津体育,http://192.168.2.1:3000/tj_tianjin-sports
-天津教育,http://192.168.2.1:3000/tj_tianjin-education
+
 
 
 
