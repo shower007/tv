@@ -1,267 +1,163 @@
 #EXTM3U
-#EXTINF:-1 group-title="未分组" ,CCTV-1 综合
-http://192.168.2.1:8767/cctv1.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-2 财经
-http://192.168.2.1:8767/cctv2.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-3 综艺
-http://192.168.2.1:8767/cctv3.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-4 中文国际
-http://192.168.2.1:8767/cctv4.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-5 体育
-http://192.168.2.1:8767/cctv5.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-5+ 体育赛事
-http://192.168.2.1:8767/cctv5p.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-6 电影
-http://192.168.2.1:8767/cctv6.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-7 国防军事
-http://192.168.2.1:8767/cctv7.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-8 电视剧
-http://192.168.2.1:8767/cctv8.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-9 纪录
-http://192.168.2.1:8767/cctv9.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-10 科教
-http://192.168.2.1:8767/cctv10.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-11 戏曲
-http://192.168.2.1:8767/cctv11.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-12 社会与法
-http://192.168.2.1:8767/cctv12.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-13 新闻
-http://192.168.2.1:8767/cctv13.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-14 少儿
-http://192.168.2.1:8767/cctv14.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-15 音乐
-http://192.168.2.1:8767/cctv15.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-16 奥林匹克
-http://192.168.2.1:8767/cctv16.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-16 4K
-http://192.168.2.1:8767/cctv164k.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-17 农业农村
-http://192.168.2.1:8767/cctv17.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-4K 超高清
-http://192.168.2.1:8767/cctv4k.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-8K 超高清
-http://192.168.2.1:8767/cctv8k.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV 风云剧场
-http://192.168.2.1:8767/cctvfyjc.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV 第一剧场
-http://192.168.2.1:8767/cctvdyjc.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV 怀旧剧场
-http://192.168.2.1:8767/cctvhjjc.m3u8
-#EXTINF:-1 group-title="未分组" ,北京卫视
-http://192.168.2.1:8767/bjws.m3u8
-#EXTINF:-1 group-title="未分组" ,江苏卫视
-http://192.168.2.1:8767/jsws.m3u8
-#EXTINF:-1 group-title="未分组" ,东方卫视
-http://192.168.2.1:8767/dfws.m3u8
-#EXTINF:-1 group-title="未分组" ,浙江卫视
-http://192.168.2.1:8767/zjws.m3u8
-#EXTINF:-1 group-title="未分组" ,湖南卫视
-http://192.168.2.1:8767/hnws.m3u8
-#EXTINF:-1 group-title="未分组" ,湖北卫视
-http://192.168.2.1:8767/hbws.m3u8
-#EXTINF:-1 group-title="未分组" ,广东卫视
-http://192.168.2.1:8767/gdws.m3u8
-#EXTINF:-1 group-title="未分组" ,广西卫视
-http://192.168.2.1:8767/gxws.m3u8
-#EXTINF:-1 group-title="未分组" ,黑龙江卫视
-http://192.168.2.1:8767/hljws.m3u8
-#EXTINF:-1 group-title="未分组" ,海南卫视
-http://192.168.2.1:8767/hainanws.m3u8
-#EXTINF:-1 group-title="未分组" ,重庆卫视
-http://192.168.2.1:8767/cqws.m3u8
-#EXTINF:-1 group-title="未分组" ,深圳卫视
-http://192.168.2.1:8767/szws.m3u8
-#EXTINF:-1 group-title="未分组" ,四川卫视
-http://192.168.2.1:8767/scws.m3u8
-#EXTINF:-1 group-title="未分组" ,河南卫视
-http://192.168.2.1:8767/henanws.m3u8
-#EXTINF:-1 group-title="未分组" ,东南卫视
-http://192.168.2.1:8767/dnws.m3u8
-#EXTINF:-1 group-title="未分组" ,贵州卫视
-http://192.168.2.1:8767/gzws.m3u8
-#EXTINF:-1 group-title="未分组" ,江西卫视
-http://192.168.2.1:8767/jxws.m3u8
-#EXTINF:-1 group-title="未分组" ,辽宁卫视
-http://192.168.2.1:8767/lnws.m3u8
-#EXTINF:-1 group-title="未分组" ,安徽卫视
-http://192.168.2.1:8767/ahws.m3u8
-#EXTINF:-1 group-title="未分组" ,河北卫视
-http://192.168.2.1:8767/hebws.m3u8
-#EXTINF:-1 group-title="未分组" ,山东卫视
-http://192.168.2.1:8767/sdws.m3u8
-#EXTINF:-1 group-title="未分组" ,天津卫视
-http://192.168.2.1:8767/tjws.m3u8
-#EXTINF:-1 group-title="未分组" ,吉林卫视
-http://192.168.2.1:8767/jlws.m3u8
-#EXTINF:-1 group-title="未分组" ,陕西卫视
-http://192.168.2.1:8767/saxws.m3u8
-#EXTINF:-1 group-title="未分组" ,宁夏卫视
-http://192.168.2.1:8767/nxws.m3u8
-#EXTINF:-1 group-title="未分组" ,内蒙古卫视
-http://192.168.2.1:8767/nmgws.m3u8
-#EXTINF:-1 group-title="未分组" ,云南卫视
-http://192.168.2.1:8767/ynws.m3u8
-#EXTINF:-1 group-title="未分组" ,山西卫视
-http://192.168.2.1:8767/shanxiws.m3u8
-#EXTINF:-1 group-title="未分组" ,甘肃卫视
-http://192.168.2.1:8767/gsws.m3u8
-#EXTINF:-1 group-title="未分组" ,青海卫视
-http://192.168.2.1:8767/qhws.m3u8
-#EXTINF:-1 group-title="未分组" ,西藏卫视
-http://192.168.2.1:8767/xizangws.m3u8
-#EXTINF:-1 group-title="未分组" ,新疆卫视
-http://192.168.2.1:8767/xjws.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-4K 超高清
-http://192.168.2.1:8767/cctv4k.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-16 4K
-http://192.168.2.1:8767/cctv164k.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-8K 超高清
-http://192.168.2.1:8767/cctv8k.m3u8
-#EXTINF:-1 group-title="未分组" ,北京卫视4K
-http://192.168.2.1:8767/bjws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,天津卫视4K
-http://192.168.2.1:8767/tjws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,辽宁卫视4K
-http://192.168.2.1:8767/lnws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,东方卫视4K
-http://192.168.2.1:8767/dfws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,江苏卫视4K
-http://192.168.2.1:8767/jsws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,江苏卫视4K
-http://192.168.2.1:8767/jsws4k_alt.m3u8
-#EXTINF:-1 group-title="未分组" ,浙江卫视4K
-http://192.168.2.1:8767/zjws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,浙江卫视4K
-http://192.168.2.1:8767/zjws4k_alt.m3u8
-#EXTINF:-1 group-title="未分组" ,江西卫视4K
-http://192.168.2.1:8767/jxws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,山东卫视4K
-http://192.168.2.1:8767/sdws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,湖南卫视4K
-http://192.168.2.1:8767/hnws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,广东卫视4K
-http://192.168.2.1:8767/gdws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,重庆卫视4K
-http://192.168.2.1:8767/cqws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,四川卫视4K
-http://192.168.2.1:8767/scws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,贵州卫视4K
-http://192.168.2.1:8767/gzws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,贵州卫视4K
-http://192.168.2.1:8767/gzws4k_alt.m3u8
-#EXTINF:-1 group-title="未分组" ,深圳卫视4K
-http://192.168.2.1:8767/szws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,深圳卫视4K
-http://192.168.2.1:8767/szws4k_alt.m3u8
-#EXTINF:-1 group-title="未分组" ,河北卫视4K
-http://192.168.2.1:8767/hebws4k.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV-1 综合
-http://180.165.56.206:4022/rtp/233.18.204.52:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-2 财经
-http://180.165.56.206:4022/rtp/233.18.204.68:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-3 综艺
-http://180.165.56.206:4022/rtp/233.18.204.69:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-4 中文国际
-http://180.165.56.206:4022/rtp/233.18.204.70:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-5 体育
-http://180.165.56.206:4022/rtp/233.18.204.71:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-5+ 体育赛事
-http://180.165.56.206:4022/rtp/233.18.204.67:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-6 电影
-http://180.165.56.206:4022/rtp/233.18.204.72:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-7 国防军事
-http://180.165.56.206:4022/rtp/233.18.204.73:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-8 电视剧
-http://180.165.56.206:4022/rtp/233.18.204.74:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-9 纪录
-http://180.165.56.206:4022/rtp/233.18.204.75:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-10 科教
-http://180.165.56.206:4022/rtp/233.18.204.76:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-11 戏曲
-http://180.165.56.206:4022/rtp/233.18.204.77:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-12 社会与法
-http://180.165.56.206:4022/rtp/233.18.204.78:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-13 新闻
-http://180.165.56.206:4022/rtp/233.18.204.79:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-14 少儿
-http://180.165.56.206:4022/rtp/233.18.204.80:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-15 音乐
-http://180.165.56.206:4022/rtp/233.18.204.81:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-16 奥林匹克
-http://180.165.56.206:4022/rtp/233.18.204.114:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-17 农业农村
-http://180.165.56.206:4022/rtp/233.18.204.83:5140
-#EXTINF:-1 group-title="未分组" ,CCTV-4K 超高清
-http://180.165.56.206:4022/rtp/233.18.204.188:5140
-#EXTINF:-1 group-title="未分组" ,北京卫视
-http://180.165.56.206:4022/rtp/233.18.204.87:5140
-#EXTINF:-1 group-title="未分组" ,江苏卫视
-http://180.165.56.206:4022/rtp/233.18.204.85:5140
-#EXTINF:-1 group-title="未分组" ,东方卫视
-http://180.165.56.206:4022/rtp/233.18.204.51:5140
-#EXTINF:-1 group-title="未分组" ,浙江卫视
-http://180.165.56.206:4022/rtp/233.18.204.84:5140
-#EXTINF:-1 group-title="未分组" ,湖南卫视
-http://180.165.56.206:4022/rtp/233.18.204.86:5140
-#EXTINF:-1 group-title="未分组" ,湖北卫视
-http://180.165.56.206:4022/rtp/233.18.204.92:5140
-#EXTINF:-1 group-title="未分组" ,广东卫视
-http://180.165.56.206:4022/rtp/233.18.204.88:5140
-#EXTINF:-1 group-title="未分组" ,广西卫视
-http://180.165.56.206:4022/rtp/233.18.204.107:5140
-#EXTINF:-1 group-title="未分组" ,黑龙江卫视
-http://180.165.56.206:4022/rtp/233.18.204.90:5140
-#EXTINF:-1 group-title="未分组" ,海南卫视
-http://180.165.56.206:4022/rtp/233.18.204.102:5140
-#EXTINF:-1 group-title="未分组" ,重庆卫视
-http://180.165.56.206:4022/rtp/233.18.204.100:5140
-#EXTINF:-1 group-title="未分组" ,深圳卫视
-http://180.165.56.206:4022/rtp/233.18.204.89:5140
-#EXTINF:-1 group-title="未分组" ,四川卫视
-http://180.165.56.206:4022/rtp/233.18.204.99:5140
-#EXTINF:-1 group-title="未分组" ,河南卫视
-http://180.165.56.206:4022/rtp/233.18.204.105:5140
-#EXTINF:-1 group-title="未分组" ,东南卫视
-http://180.165.56.206:4022/rtp/233.18.204.94:5140
-#EXTINF:-1 group-title="未分组" ,贵州卫视
-http://180.165.56.206:4022/rtp/233.18.204.101:5140
-#EXTINF:-1 group-title="未分组" ,江西卫视
-http://180.165.56.206:4022/rtp/233.18.204.95:5140
-#EXTINF:-1 group-title="未分组" ,辽宁卫视
-http://180.165.56.206:4022/rtp/233.18.204.96:5140
-#EXTINF:-1 group-title="未分组" ,安徽卫视
-http://180.165.56.206:4022/rtp/233.18.204.93:5140
-#EXTINF:-1 group-title="未分组" ,河北卫视
-http://180.165.56.206:4022/rtp/233.18.204.103:5140
-#EXTINF:-1 group-title="未分组" ,山东卫视
-http://180.165.56.206:4022/rtp/233.18.204.91:5140
-#EXTINF:-1 group-title="未分组" ,天津卫视
-http://180.165.56.206:4022/rtp/233.18.204.97:5140
-#EXTINF:-1 group-title="未分组" ,吉林卫视
-http://180.165.56.206:4022/rtp/233.18.204.108:5140
-#EXTINF:-1 group-title="未分组" ,陕西卫视
-http://180.165.56.206:4022/rtp/233.18.204.223:5140
-#EXTINF:-1 group-title="未分组" ,宁夏卫视
-http://180.165.56.206:4022/rtp/233.18.204.230:5140
-#EXTINF:-1 group-title="未分组" ,内蒙古卫视
-http://180.165.56.206:4022/rtp/233.18.204.217:5140
-#EXTINF:-1 group-title="未分组" ,云南卫视
-http://180.165.56.206:4022/rtp/233.18.204.106:5140
-#EXTINF:-1 group-title="未分组" ,山西卫视
-http://180.165.56.206:4022/rtp/233.18.204.211:5140
-#EXTINF:-1 group-title="未分组" ,甘肃卫视
-http://180.165.56.206:4022/rtp/233.18.204.110:5140
-#EXTINF:-1 group-title="未分组" ,青海卫视
-http://180.165.56.206:4022/rtp/233.18.204.112:5140
-#EXTINF:-1 group-title="未分组" ,西藏卫视
-http://180.165.56.206:4022/rtp/233.18.204.222:5140
-#EXTINF:-1 group-title="未分组" ,新疆卫视
-http://180.165.56.206:4022/rtp/233.18.204.220:5140
-#EXTINF:-1 group-title="未分组" ,CETV-1
-http://180.165.56.206:4022/rtp/233.18.204.98:5140
-#EXTINF:-1 group-title="未分组" ,CETV-1
-http://192.168.2.1:8767/cetv1.m3u8
-#EXTINF:-1 group-title="未分组" ,国学频道
-http://192.168.2.1:8767/guoxue.m3u8
-
-
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV1综合
+http://218.81.0.25:3000/608807420
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV2财经
+http://218.81.0.25:3000/631780532
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV3综艺
+http://218.81.0.25:3000/624878271
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV4中文国际
+http://218.81.0.25:3000/631780421
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV5体育
+http://218.81.0.25:3000/641886683
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV5+体育赛事
+http://218.81.0.25:3000/641886773
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV6电影
+http://218.81.0.25:3000/624878396
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV7国防军事
+http://218.81.0.25:3000/673168121
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV8电视剧
+http://218.81.0.25:3000/624878356
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV9纪录
+http://218.81.0.25:3000/673168140
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV10科教
+http://218.81.0.25:3000/624878405
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV11戏曲
+http://218.81.0.25:3000/667987558
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV12社会与法
+http://218.81.0.25:3000/673168185
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV13新闻
+http://218.81.0.25:3000/608807423
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV14少儿
+http://218.81.0.25:3000/624878440
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV15音乐
+http://218.81.0.25:3000/673168223
+#EXTINF:-1 group-title="直播0,#genre#" ,CCTV17农业农村
+http://218.81.0.25:3000/673168256
+#EXTINF:-1 group-title="直播0,#genre#" ,东方卫视
+http://218.81.0.25:3000/651632648
+#EXTINF:-1 group-title="直播0,#genre#" ,江苏卫视
+http://218.81.0.25:3000/623899368
+#EXTINF:-1 group-title="直播0,#genre#" ,广东卫视
+http://218.81.0.25:3000/608831231
+#EXTINF:-1 group-title="直播0,#genre#" ,北京卫视
+http://218.81.0.25:3000/630287636
+#EXTINF:-1 group-title="直播0,#genre#" ,辽宁卫视
+http://218.81.0.25:3000/630291707
+#EXTINF:-1 group-title="直播0,#genre#" ,河北卫视
+http://218.81.0.25:3000/962042070
+#EXTINF:-1 group-title="直播0,#genre#" ,江西卫视
+http://218.81.0.25:3000/783847495
+#EXTINF:-1 group-title="直播0,#genre#" ,河南卫视
+http://218.81.0.25:3000/790187291
+#EXTINF:-1 group-title="直播0,#genre#" ,陕西卫视
+http://218.81.0.25:3000/738910838
+#EXTINF:-1 group-title="直播0,#genre#" ,大湾区卫视
+http://218.81.0.25:3000/608917627
+#EXTINF:-1 group-title="直播0,#genre#" ,湖北卫视
+http://218.81.0.25:3000/947472496
+#EXTINF:-1 group-title="直播0,#genre#" ,吉林卫视
+http://218.81.0.25:3000/947472500
+#EXTINF:-1 group-title="直播0,#genre#" ,青海卫视
+http://218.81.0.25:3000/947472506
+#EXTINF:-1 group-title="直播0,#genre#" ,东南卫视
+http://218.81.0.25:3000/849116810
+#EXTINF:-1 group-title="直播0,#genre#" ,海南卫视
+http://218.81.0.25:3000/947472502
+#EXTINF:-1 group-title="直播0,#genre#" ,海峡卫视
+http://218.81.0.25:3000/849119120
+#EXTINF:-1 group-title="直播0,#genre#" ,中国农林卫视
+http://218.81.0.25:3000/956904896
+#EXTINF:-1 group-title="直播0,#genre#" ,兵团卫视
+http://218.81.0.25:3000/956923145
+#EXTINF:-1 group-title="直播0,#genre#" ,宁夏卫视
+http://218.81.0.25:3000/738910535
+#EXTINF:-1 group-title="直播0,#genre#" ,重庆卫视
+http://218.81.0.25:3000/738910914
+#EXTINF:-1 group-title="直播0,#genre#" ,三沙卫视
+http://218.81.0.25:3000/961023778
+#EXTINF:-1 group-title="直播0,#genre#" ,黑龙江卫视
+http://218.81.0.25:3000/738906901
+#EXTINF:-1 group-title="直播0,#genre#" ,上视新闻综合
+http://218.81.0.25:3000/651632657
+#EXTINF:-1 group-title="直播0,#genre#" ,上视东方影视
+http://218.81.0.25:3000/617290047
+#EXTINF:-1 group-title="直播0,#genre#" ,上海第一财经
+http://218.81.0.25:3000/608780988
+#EXTINF:-1 group-title="直播0,#genre#" ,南京新闻综合频道
+http://218.81.0.25:3000/838109047
+#EXTINF:-1 group-title="直播0,#genre#" ,南京教科频道
+http://218.81.0.25:3000/838153729
+#EXTINF:-1 group-title="直播0,#genre#" ,南京十八频道
+http://218.81.0.25:3000/838151753
+#EXTINF:-1 group-title="直播0,#genre#" ,体育休闲频道
+http://218.81.0.25:3000/626064707
+#EXTINF:-1 group-title="直播0,#genre#" ,江苏城市频道
+http://218.81.0.25:3000/626064714
+#EXTINF:-1 group-title="直播0,#genre#" ,江苏国际
+http://218.81.0.25:3000/626064674
+#EXTINF:-1 group-title="直播0,#genre#" ,江苏教育
+http://218.81.0.25:3000/628008321
+#EXTINF:-1 group-title="直播0,#genre#" ,江苏影视频道
+http://218.81.0.25:3000/626064697
+#EXTINF:-1 group-title="直播0,#genre#" ,江苏综艺频道
+http://218.81.0.25:3000/626065193
+#EXTINF:-1 group-title="直播0,#genre#" ,公共新闻频道
+http://218.81.0.25:3000/626064693
+#EXTINF:-1 group-title="直播0,#genre#" ,盐城新闻综合
+http://218.81.0.25:3000/639731825
+#EXTINF:-1 group-title="直播0,#genre#" ,淮安新闻综合
+http://218.81.0.25:3000/639731826
+#EXTINF:-1 group-title="直播0,#genre#" ,泰州新闻综合
+http://218.81.0.25:3000/639731818
+#EXTINF:-1 group-title="直播0,#genre#" ,连云港新闻综合
+http://218.81.0.25:3000/639731715
+#EXTINF:-1 group-title="直播0,#genre#" ,宿迁新闻综合
+http://218.81.0.25:3000/639731832
+#EXTINF:-1 group-title="直播0,#genre#" ,徐州新闻综合
+http://218.81.0.25:3000/639731747
+#EXTINF:-1 group-title="直播0,#genre#" ,优漫卡通频道
+http://218.81.0.25:3000/626064703
+#EXTINF:-1 group-title="直播0,#genre#" ,南通新闻综合
+http://218.81.0.25:3000/955227985
+#EXTINF:-1 group-title="直播0,#genre#" ,宜兴新闻综合
+http://218.81.0.25:3000/955227996
+#EXTINF:-1 group-title="直播0,#genre#" ,溧水新闻综合
+http://218.81.0.25:3000/639737327
+#EXTINF:-1 group-title="直播0,#genre#" ,陕西都市青春频道
+http://218.81.0.25:3000/956909358
+#EXTINF:-1 group-title="直播0,#genre#" ,陕西秦腔频道
+http://218.81.0.25:3000/956909303
+#EXTINF:-1 group-title="直播0,#genre#" ,陕西新闻资讯频道
+http://218.81.0.25:3000/956909289
+#EXTINF:-1 group-title="直播0,#genre#" ,镇江新闻综合
+http://218.81.0.25:3000/639731783
+#EXTINF:-1 group-title="直播0,#genre#" ,海南广播电视总台新闻频道
+http://218.81.0.25:3000/962067517
+#EXTINF:-1 group-title="直播0,#genre#" ,海南广播电视总台自贸频道
+http://218.81.0.25:3000/962045226
+#EXTINF:-1 group-title="直播0,#genre#" ,海南广播电视总台社会与法频道
+http://218.81.0.25:3000/962045223
+#EXTINF:-1 group-title="直播0,#genre#" ,海南广播电视总台文旅频道
+http://218.81.0.25:3000/962067526
+#EXTINF:-1 group-title="直播0,#genre#" ,海南广播电视总台少儿频道
+http://218.81.0.25:3000/962067523
+#EXTINF:-1 group-title="直播0,#genre#" ,广东珠江频道
+http://218.81.0.25:3000/639731952
+#EXTINF:-1 group-title="直播0,#genre#" ,吉林生活频道
+http://218.81.0.25:3000/968553133
+#EXTINF:-1 group-title="直播0,#genre#" ,吉林综艺文化频道
+http://218.81.0.25:3000/968553163
+#EXTINF:-1 group-title="直播0,#genre#" ,吉林乡村频道
+http://218.81.0.25:3000/968553176
+#EXTINF:-1 group-title="直播0,#genre#" ,吉林影视频道
+http://218.81.0.25:3000/968553184
+#EXTINF:-1 group-title="直播0,#genre#" ,吉林都市频道
+http://218.81.0.25:3000/968553190
+#EXTINF:-1 group-title="直播0,#genre#" ,CETV1
+http://218.81.0.25:3000/923287154
+#EXTINF:-1 group-title="直播0,#genre#" ,CETV2
+http://218.81.0.25:3000/923287211
+#EXTINF:-1 group-title="直播0,#genre#" ,CETV4
+http://218.81.0.25:3000/923287339
+#EXTINF:-1 group-title="直播0,#genre#" ,山东教育
+http://218.81.0.25:3000/609154353
