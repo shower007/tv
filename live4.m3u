@@ -161,3 +161,116 @@ http://218.81.0.25:3000/923287211
 http://218.81.0.25:3000/923287339
 #EXTINF:-1 group-title="直播0,#genre#" ,山东教育
 http://218.81.0.25:3000/609154353
+
+#EXTINF:-1 group-title="未分组" ,CCTV-1 综合
+http://180.165.56.206:4022/rtp/233.18.204.52:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-2 财经
+http://180.165.56.206:4022/rtp/233.18.204.68:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-3 综艺
+http://180.165.56.206:4022/rtp/233.18.204.69:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-4 中文国际
+http://180.165.56.206:4022/rtp/233.18.204.70:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-5 体育
+http://180.165.56.206:4022/rtp/233.18.204.71:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-5+ 体育赛事
+http://180.165.56.206:4022/rtp/233.18.204.67:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-6 电影
+http://180.165.56.206:4022/rtp/233.18.204.72:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-7 国防军事
+http://180.165.56.206:4022/rtp/233.18.204.73:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-8 电视剧
+http://180.165.56.206:4022/rtp/233.18.204.74:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-9 纪录
+http://180.165.56.206:4022/rtp/233.18.204.75:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-10 科教
+http://180.165.56.206:4022/rtp/233.18.204.76:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-11 戏曲
+http://180.165.56.206:4022/rtp/233.18.204.77:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-12 社会与法
+http://180.165.56.206:4022/rtp/233.18.204.78:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-13 新闻
+http://180.165.56.206:4022/rtp/233.18.204.79:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-14 少儿
+http://180.165.56.206:4022/rtp/233.18.204.80:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-15 音乐
+http://180.165.56.206:4022/rtp/233.18.204.81:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-16 奥林匹克
+http://180.165.56.206:4022/rtp/233.18.204.114:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-17 农业农村
+http://180.165.56.206:4022/rtp/233.18.204.83:5140
+#EXTINF:-1 group-title="未分组" ,CCTV-4K 超高清
+http://180.165.56.206:4022/rtp/233.18.204.188:5140
+#EXTINF:-1 group-title="未分组" ,北京卫视
+http://180.165.56.206:4022/rtp/233.18.204.87:5140
+#EXTINF:-1 group-title="未分组" ,江苏卫视
+http://180.165.56.206:4022/rtp/233.18.204.85:5140
+#EXTINF:-1 group-title="未分组" ,东方卫视
+http://180.165.56.206:4022/rtp/233.18.204.51:5140
+#EXTINF:-1 group-title="未分组" ,浙江卫视
+http://180.165.56.206:4022/rtp/233.18.204.84:5140
+#EXTINF:-1 group-title="未分组" ,湖南卫视
+http://180.165.56.206:4022/rtp/233.18.204.86:5140
+#EXTINF:-1 group-title="未分组" ,湖北卫视
+http://180.165.56.206:4022/rtp/233.18.204.92:5140
+#EXTINF:-1 group-title="未分组" ,广东卫视
+http://180.165.56.206:4022/rtp/233.18.204.88:5140
+#EXTINF:-1 group-title="未分组" ,广西卫视
+http://180.165.56.206:4022/rtp/233.18.204.107:5140
+#EXTINF:-1 group-title="未分组" ,黑龙江卫视
+http://180.165.56.206:4022/rtp/233.18.204.90:5140
+#EXTINF:-1 group-title="未分组" ,海南卫视
+http://180.165.56.206:4022/rtp/233.18.204.102:5140
+#EXTINF:-1 group-title="未分组" ,重庆卫视
+http://180.165.56.206:4022/rtp/233.18.204.100:5140
+#EXTINF:-1 group-title="未分组" ,深圳卫视
+http://180.165.56.206:4022/rtp/233.18.204.89:5140
+#EXTINF:-1 group-title="未分组" ,四川卫视
+http://180.165.56.206:4022/rtp/233.18.204.99:5140
+#EXTINF:-1 group-title="未分组" ,河南卫视
+http://180.165.56.206:4022/rtp/233.18.204.105:5140
+#EXTINF:-1 group-title="未分组" ,东南卫视
+http://180.165.56.206:4022/rtp/233.18.204.94:5140
+#EXTINF:-1 group-title="未分组" ,贵州卫视
+http://180.165.56.206:4022/rtp/233.18.204.101:5140
+#EXTINF:-1 group-title="未分组" ,江西卫视
+http://180.165.56.206:4022/rtp/233.18.204.95:5140
+#EXTINF:-1 group-title="未分组" ,辽宁卫视
+http://180.165.56.206:4022/rtp/233.18.204.96:5140
+#EXTINF:-1 group-title="未分组" ,安徽卫视
+http://180.165.56.206:4022/rtp/233.18.204.93:5140
+#EXTINF:-1 group-title="未分组" ,河北卫视
+http://180.165.56.206:4022/rtp/233.18.204.103:5140
+#EXTINF:-1 group-title="未分组" ,山东卫视
+http://180.165.56.206:4022/rtp/233.18.204.91:5140
+#EXTINF:-1 group-title="未分组" ,天津卫视
+http://180.165.56.206:4022/rtp/233.18.204.97:5140
+#EXTINF:-1 group-title="未分组" ,吉林卫视
+http://180.165.56.206:4022/rtp/233.18.204.108:5140
+#EXTINF:-1 group-title="未分组" ,陕西卫视
+http://180.165.56.206:4022/rtp/233.18.204.223:5140
+#EXTINF:-1 group-title="未分组" ,宁夏卫视
+http://180.165.56.206:4022/rtp/233.18.204.230:5140
+#EXTINF:-1 group-title="未分组" ,内蒙古卫视
+http://180.165.56.206:4022/rtp/233.18.204.217:5140
+#EXTINF:-1 group-title="未分组" ,云南卫视
+http://180.165.56.206:4022/rtp/233.18.204.106:5140
+#EXTINF:-1 group-title="未分组" ,山西卫视
+http://180.165.56.206:4022/rtp/233.18.204.211:5140
+#EXTINF:-1 group-title="未分组" ,甘肃卫视
+http://180.165.56.206:4022/rtp/233.18.204.110:5140
+#EXTINF:-1 group-title="未分组" ,青海卫视
+http://180.165.56.206:4022/rtp/233.18.204.112:5140
+#EXTINF:-1 group-title="未分组" ,西藏卫视
+http://180.165.56.206:4022/rtp/233.18.204.222:5140
+#EXTINF:-1 group-title="未分组" ,新疆卫视
+http://180.165.56.206:4022/rtp/233.18.204.220:5140
+#EXTINF:-1 group-title="未分组" ,CETV-1
+http://180.165.56.206:4022/rtp/233.18.204.98:5140
+#EXTINF:-1 group-title="未分组" ,CETV-1
+http://192.168.2.1:8767/cetv1.m3u8
+#EXTINF:-1 group-title="未分组" ,国学频道
+http://192.168.2.1:8767/guoxue.m3u8
+#EXTINF:-1 group-title="未分组" ,娱乐 
+http://cdn.adultiptv.net/gay.m3u8,http://live.redtraffic.xyz/gay.m3u8,http://play.iptvxxx.net/gay.m3u8,https://live.adultiptv.net/gay.m3u8
+
+
