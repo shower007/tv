@@ -263,6 +263,5 @@ http://180.165.56.206:4022/rtp/233.18.204.98:5140
 http://192.168.2.1:8767/cetv1.m3u8
 #EXTINF:-1 group-title="未分组" ,国学频道
 http://192.168.2.1:8767/guoxue.m3u8
-
-#EXTINF:-1 tvg-id="国学" tvg-name="国学频道" tvg-logo="https://garysclub.sharewithyou.dpdns.org/logos/ysp-live-logos/guoxue.png" group-title="卫视" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",国学频道
+#EXTINF:-1 group-title="未分组" ,娱乐
 http://cdn.adultiptv.net/gay.m3u8,http://live.redtraffic.xyz/gay.m3u8,http://play.iptvxxx.net/gay.m3u8,https://live.adultiptv.net/gay.m3u8
