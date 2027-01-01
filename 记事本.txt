@@ -5,7 +5,7 @@ https://github.com/anefzaoui/misterdownloadmanager
 https://github.com/kunkundi/crossdesk
 https://github.com/storytold/craft-anything
 https://github.com/khscience/OSkhQuant
-
+https://github.com/jianchang512/ChatTTS-ui/releases
 
 Activate Windows / Office   https://github.com/massgravel/Microsoft-Activation-Scripts
 IDM-Activation-Script        https://github.com/hanmaoye/IDM-Activation-Script  
